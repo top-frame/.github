@@ -7,14 +7,14 @@
 <p align="center">
   <b>A lightweight macOS menu bar monitor and manager.</b><br>
   Hide menu bar icons, watch every stat, ping your hosts, and keep the Mac awake.<br>
-  Free, open source, about 19–22 MB idle.
+  Free and open source, with idle RAM as low as 12 MB for the menu bar process.
 </p>
 
 <p align="center">
   <a href="https://github.com/top-frame/top-frame/releases/latest"><img alt="Download the latest release" src="https://img.shields.io/github/v/release/top-frame/top-frame?label=download&color=0a84ff"></a>
   <img alt="License: GPL-3.0-or-later" src="https://img.shields.io/badge/license-GPL--3.0--or--later-green">
   <img alt="macOS 12+" src="https://img.shields.io/badge/macOS-12%2B-blue">
-  <img alt="About 19–22 MB of RAM while idle" src="https://img.shields.io/badge/RAM-19--22%20MB%20idle-a284ff">
+  <img alt="As low as 12 MB of RAM at idle" src="https://img.shields.io/badge/RAM-from%2012%20MB%20idle-a284ff">
   <a href="https://github.com/top-frame/top-frame/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/top-frame/top-frame?color=ff9f0a"></a>
 </p>
 
@@ -32,7 +32,7 @@ Top Frame replaces a stack of menu bar utilities with one native app:
 - **Power tools**: keep awake, charge limit, and an action when the lid closes.
 - **Dashboard extras**: command palette, layouts, themes, history, alerts, plugins and a local MCP bridge.
 
-The menu bar process is Rust and native AppKit status items. The dashboard is a short-lived Tauri process that exits when you close it, so no web view runs at idle.
+The menu bar process is Rust and native AppKit status items. The 12 MB measurement used just the CPU item with the dashboard closed. The dashboard is a short-lived Tauri process that exits when you close it.
 
 ## Install
 
